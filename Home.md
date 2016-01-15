@@ -5,9 +5,9 @@ In the morning, Fearless and the Harbor Foundation met and went over user person
 ###Personas
 
 * Admin
-** Site Admin
-** School District Personel / School Admin
-** Project Evaluators
+..* Site Admin
+..* School District Personel / School Admin
+..* Project Evaluators
 
 * Team Lead
 * Team Member
